@@ -1,0 +1,81 @@
+# Operators & Expressions Assignment Solutions
+
+def AddTwoNumbers(A, B):
+    return A + B
+
+def Is_Valid(A, B):
+    return A < 10 and A > B
+
+def Check(A, B):
+    return A % 10 == 0 or B % 10 == 0
+
+def First_Digit(N):
+    return N // 1000
+
+def Last_Digit(N):
+    return N % 10
+
+def Find_the_remainder(A, B):
+    return B % A
+
+def Multiply_two_number(A, B):
+    return A * B
+
+def Sum(A, B, C):
+    return A + B + C
+
+def Average(A, B, C):
+    return round((A + B + C) / 3, 2)
+
+
+def main():
+    print("ENTER YOUR CHOICE")
+    choice = int(input())
+
+    if choice == 1:
+        A = int(input())
+        B = int(input())
+        print(AddTwoNumbers(A, B))
+
+    elif choice == 2:
+        A = int(input())
+        B = int(input())
+        print(Is_Valid(A, B))
+
+    elif choice == 3:
+        A = int(input())
+        B = int(input())
+        print(Check(A, B))
+
+    elif choice == 4:
+        N = int(input())
+        print(First_Digit(N))
+
+    elif choice == 5:
+        N = int(input())
+        print(Last_Digit(N))
+
+    elif choice == 6:
+        A = int(input())
+        B = int(input())
+        print(Find_the_remainder(A, B))
+
+    elif choice == 7:
+        A = int(input())
+        B = int(input())
+        print(Multiply_two_number(A, B))
+
+    elif choice == 8:
+        A = int(input())
+        B = int(input())
+        C = int(input())
+
+        print(Sum(A, B, C))
+        print(Average(A, B, C))
+
+    else:
+        print("Invalid Choice")
+
+
+if __name__ == "__main__":
+    main()
